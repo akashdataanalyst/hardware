@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Store Locator | Shree Sanitary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Contact Us & Service Support</h1>
+      <nav class="crumbs"><a href="index.html">Home</a> / <span>Contact</span></nav>
+    </div>
+  </section>
+
+  <div class="wrap contact-grid">
+    <div class="info-box">
+      <h2 style="margin-bottom:18px">Get in Touch</h2>
+      <p><b>📍 Showroom Address</b><span class="fill-address"></span></p>
+      <p><b>📞 Phone</b><span class="fill-phone"></span></p>
+      <p><b>✉️ Email</b><span class="fill-email"></span></p>
+      <p><b>🕘 Timings</b><span class="fill-hours"></span></p>
+    </div>
+    <div>
+      <h2 style="margin-bottom:18px">Send an Enquiry</h2>
+      <form class="form" id="contact-form">
+        <input name="name" placeholder="Your Name" required>
+        <input name="phone" placeholder="Mobile Number" type="tel" required>
+        <select name="type">
+          <option>Product Enquiry</option>
+          <option>Bulk / Contractor Quote</option>
+          <option>Installation / Service</option>
+          <option>Warranty Claim</option>
+          <option>Become a Dealer</option>
+        </select>
+        <textarea name="message" placeholder="Your message / product list"></textarea>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <section class="section soft" id="locator">
+    <div class="wrap">
+      <h2 class="section-title">Store Locator</h2>
+      <p class="section-sub">Visit our showroom to see the full range</p>
+      <iframe id="map" class="map" loading="lazy" title="Store location map"></iframe>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
