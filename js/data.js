@@ -4,8 +4,8 @@
 const SITE = {
   brand: "Shree Sanitary",
   tagline: "Bath & Kitchen Solutions",
-  phone: "+91 98765 43210",
-  whatsapp: "919876543210",          // country code + number, no "+" or spaces
+  phone: "+91 82855 10287",
+  whatsapp: "918285510287",          // country code + number, no "+" or spaces
   email: "info@shreesanitary.in",
   address: "Shop No. 12, Main Market, Your City, India - 000000",
   hours: "Mon - Sat: 9:30 AM - 8:30 PM",
@@ -22,8 +22,8 @@ const CATEGORIES = [
   { id: "closets",     name: "Water Closets",         space: "bathroom", color: "#3d556b" },
   { id: "accessories", name: "Bath Accessories",      space: "bathroom", color: "#8a6d3b" },
   { id: "sinks",       name: "Kitchen Sinks",         space: "kitchen",  color: "#4b5d4a" },
-  { id: "pipes",       name: "Pipes & Fittings",      space: "kitchen",  color: "#7a4b3a" },
-  { id: "tiles",       name: "Tiles & Surfaces",      space: "bathroom", color: "#6b5b7a" }
+  { id: "pipes",       name: "Pipes & Fittings",      space: "kitchen",  color: "#7a4b3a" }
+  
 ];
 
 // ============================================================
