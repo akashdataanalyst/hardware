@@ -22,7 +22,8 @@ const CATEGORIES = [
   { id: "closets",     name: "Water Closets",         space: "bathroom", color: "#3d556b" },
   { id: "accessories", name: "Bath Accessories",      space: "bathroom", color: "#8a6d3b" },
   { id: "sinks",       name: "Kitchen Sinks",         space: "kitchen",  color: "#4b5d4a" },
-  { id: "pipes",       name: "Pipes & Fittings",      space: "kitchen",  color: "#7a4b3a" }
+  { id: "pipes",       name: "Pipes & Fittings",      space: "kitchen",  color: "#7a4b3a" },
+   { id: "pipes",       name: "test",                 space: "kitchen",  color: "#7a4b3a" }
   
 ];
 
