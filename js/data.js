@@ -6,8 +6,8 @@ const SITE = {
   tagline: "Bath & Kitchen Solutions",
   phone: "+91 82855 10287",
   whatsapp: "918285510287",          // country code + number, no "+" or spaces
-  email: "info@shreesanitary.in",
-  address: "Shop No. 12, Main Market, Your City, India - 000000",
+  email: "shivamchandsauriya@gmail.com",
+  address: "Rampark",
   hours: "Mon - Sat: 9:30 AM - 8:30 PM",
   mapQuery: "Main Market Your City India"
 };
